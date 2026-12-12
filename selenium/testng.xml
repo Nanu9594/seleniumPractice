@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+  Suite attributes:
+    name                 : suite name shown in reports
+    verbose              : console log level (0-10)
+    parallel             : none | tests | classes | methods | instances
+    thread-count         : number of threads when parallel is used
+    preserve-order       : run <test> blocks / classes in the order written (default
+true)
+    configfailurepolicy  : skip | continue (what to do if a @Before* method fails)
+    data-provider-thread-count : threads for parallel data providers
+-->
+<suite name="AllOperationsSuite"
+	verbose="1"
+	parallel="tests"
+	thread-count="4"
+	preserve-order="true"
+	configfailurepolicy="skip"
+	data-provider-thread-count="4">
+
+	<!-- Suite-level parameters: visible to every <test> (read with @Parameters) -->
+	<parameter name="env" value="qa" />
+	<parameter name="baseUrl" value="https://the-internet.herokuapp.com" />
+
+	<!-- Listeners apply to the entire suite -->
+	<listeners>
+		<listener class-name="TestListener.TestListener" />
+	</listeners>
+
+	<test name="CoreTests">
+		<classes>
+			<class name="TestNGAllOperations.TestNGAllOperations">
+				<methods>
+					<exclude name="ignoredTest" />
+				</methods>
+			</class>
+			<class name="DataProvider.DataProviderDemo" />
+			<class name="FactoryTest.FactoryDemo" />
+		</classes>
+	</test>
+
+	<test name="SmokeGroupTests">
+		<!-- groups block unchanged -->
+		<classes>
+			<class name="TestNGAllOperations.TestNGAllOperations" />
+		</classes>
+	</test>
+
+	<test name="ChromeTests">
+		<!-- parameters unchanged -->
+		<classes>
+			<class name="SeleniumTestNGDemo.SeleniumTestNGDemo" />
+		</classes>
+	</test>
+
+	<test name="HeadlessChromeTests">
+		<!-- parameters unchanged -->
+		<classes>
+			<class name="SeleniumTestNGDemo.SeleniumTestNGDemo" />
+		</classes>
+	</test>
+	<!-- Uncomment for Firefox / Edge (the browser must be installed)
+    <test name="FirefoxTests">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="SeleniumTestNGDemo"/>
+        </classes>
+    </test>
+    -->
+
+	<!-- =====================================================
+         Other options you can use
+         =====================================================
+
+         Run every class in a package:
+           <packages>
+               <package name="tests.*"/>
+           </packages>
+
+         Run another XML file:
+           <suite-files>
+               <suite-file path="smoke.xml"/>
+           </suite-files>
+
+         Group dependencies in XML:
+           <groups>
+               <dependencies>
+                   <group name="regression" depends-on="smoke"/>
+               </dependencies>
+           </groups>
+
+         Run in parallel by methods/classes instead:
+           <suite name="X" parallel="methods" thread-count="5"> ... </suite>
+
+         Per-test timeout (ms) and skip unlisted methods:
+           <test name="T" time-out="60000"> ... </test>
+    -->
+</suite>

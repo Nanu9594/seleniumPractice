@@ -1,0 +1,371 @@
+<html>
+<head>
+<title>TestNG:  CoreTests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>CoreTests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>42/0/1</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Nov 30 13:57:18 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>1 seconds (1124 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.addTest()'><b>addTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: 1, 2, 3</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.brokenGroupTest()'><b>brokenGroupTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.repeatedTest()'><b>repeatedTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.repeatedTest()'><b>repeatedTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.repeatedTest()'><b>repeatedTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.addTest()'><b>addTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: 5, 5, 10</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='FactoryTest.FactoryDemo.factoryTest()'><b>factoryTest</b><br>Test class: FactoryTest.FactoryDemo</td>
+<td></td>
+<td>0</td>
+<td>FactoryTest.FactoryDemo@b2c9a9c</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.parallelDataTest()'><b>parallelDataTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: 3</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.smokeTestOne()'><b>smokeTestOne</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.priorityMinusOne()'><b>priorityMinusOne</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.iteratorTest()'><b>iteratorTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: beta</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='FactoryTest.FactoryDemo.factoryTest()'><b>factoryTest</b><br>Test class: FactoryTest.FactoryDemo</td>
+<td></td>
+<td>0</td>
+<td>FactoryTest.FactoryDemo@2362f559</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.regressionTest()'><b>regressionTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.externalProviderTest()'><b>externalProviderTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: admin, 1</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.parallelDataTest()'><b>parallelDataTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: 1</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.parallelDataTest()'><b>parallelDataTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: 2</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.loginTest()'><b>loginTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: tomsmith, wrongPassword, false</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.parametersTest()'><b>parametersTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: qa, https://the-internet.herokuapp.com</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.iteratorTest()'><b>iteratorTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: alpha</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.cleanupAlwaysRuns()'><b>cleanupAlwaysRuns</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.expectedExceptionTest()'><b>expectedExceptionTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td><div><pre>java.lang.ArithmeticException: / by zero
+	at TestNGAllOperations.TestNGAllOperations.expectedExceptionTest(TestNGAllOperations.java:173)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2140171916", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2140171916'><pre>java.lang.ArithmeticException: / by zero
+	at TestNGAllOperations.TestNGAllOperations.expectedExceptionTest(TestNGAllOperations.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.loginTest()'><b>loginTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: unknown, whatever, false</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.timeoutTest()'><b>timeoutTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.iteratorTest()'><b>iteratorTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: gamma</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.hardAssertions()'><b>hardAssertions</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.softAssertions()'><b>softAssertions</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.initDatabase()'><b>initDatabase</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.basicTest()'><b>basicTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations<br>Test method: Basic test with a description</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.flakyTest()'><b>flakyTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.externalProviderTest()'><b>externalProviderTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: guest, 2</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='FactoryTest.FactoryDemo.factoryTest()'><b>factoryTest</b><br>Test class: FactoryTest.FactoryDemo</td>
+<td></td>
+<td>0</td>
+<td>FactoryTest.FactoryDemo@4c178a76</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.smokeAndRegressionTest()'><b>smokeAndRegressionTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.usesInitializedResources()'><b>usesInitializedResources</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.loginTest()'><b>loginTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: tomsmith, SuperSecretPassword!, true</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.priorityOne()'><b>priorityOne</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.initCache()'><b>initCache</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.logout()'><b>logout</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.openDashboard()'><b>openDashboard</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.contextAndReporterTest()'><b>contextAndReporterTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations<br>Parameters: org.testng.TestRunner@3c1364f6<br/>
+<a href="#Output-1342955711" onClick='toggleBox("Output-1342955711", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1342955711" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1342955711">
+Message written to the TestNG HTML report<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.priorityTwo()'><b>priorityTwo</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+<tr>
+<td title='DataProvider.DataProviderDemo.parallelDataTest()'><b>parallelDataTest</b><br>Test class: DataProvider.DataProviderDemo<br>Parameters: 4</td>
+<td></td>
+<td>0</td>
+<td>DataProvider.DataProviderDemo@7817fd62</td></tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.login()'><b>login</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='TestNGAllOperations.TestNGAllOperations.conditionalSkipTest()'><b>conditionalSkipTest</b><br>Test class: TestNGAllOperations.TestNGAllOperations</td>
+<td><div><pre>org.testng.SkipException: Skipped on purpose: environment not ready
+	at TestNGAllOperations.TestNGAllOperations.conditionalSkipTest(TestNGAllOperations.java:181)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace617154476", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace617154476'><pre>org.testng.SkipException: Skipped on purpose: environment not ready
+	at TestNGAllOperations.TestNGAllOperations.conditionalSkipTest(TestNGAllOperations.java:181)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>TestNGAllOperations.TestNGAllOperations@710f4dc7</td></tr>
+</table><p>
+</body>
+</html>
