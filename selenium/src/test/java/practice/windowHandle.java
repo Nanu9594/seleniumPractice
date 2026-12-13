@@ -14,38 +14,78 @@ import org.openqa.selenium.chrome.ChromeDriver;
 
 public class windowHandle {
 
-	public static void main(String[] args) throws InterruptedException, IOException {
+	public static void main(String[] args) throws IOException {
+
 		WebDriver driver = new ChromeDriver();
 		driver.get("https://the-internet.herokuapp.com/windows");
-
 		String parent = driver.getWindowHandle();
-		System.out.println("Parent window title: " + driver.getTitle());
+		System.out.println("Parent window title is: " + driver.getTitle());
 		driver.findElement(By.linkText("Click Here")).click();
 		Set<String> handle = driver.getWindowHandles();
 		for (String h : handle) {
 			if (!h.equals(parent)) {
 				driver.switchTo().window(h);
-				System.out.println("Child title is: " + driver.getTitle());
+				System.out.println("Child window title is: " + driver.getTitle());
 				driver.switchTo().window(parent);
-				System.out.println("Again Parent title is: " + driver.getTitle());
+				System.out.println("Again Parent window title is: " + driver.getTitle());
 				driver.switchTo().newWindow(WindowType.TAB);
 				TakesScreenshot screen = (TakesScreenshot) driver;
 				File src = screen.getScreenshotAs(OutputType.FILE);
-				FileUtils.copyFile(src, new File("Screenshots/window.png"));
+				File file;
+				int count =1;
+				do {
+					file = new File("Screenshots/First" +count+ ".png");
+					count++;
+				} while(file.exists());
+				FileUtils.copyFile(src, file);
 				driver.quit();
 			}
 		}
-
-		/*
-		 * String parent = driver.getWindowHandle();
-		 * System.out.println("Parent Window title: " + driver.getTitle());
-		 * driver.findElement(By.linkText("Click Here")).click(); Set<String> handle =
-		 * driver.getWindowHandles(); for (String h : handle) { if (!h.equals(parent)) {
-		 * driver.switchTo().window(h); System.out.println("Child title: " +
-		 * driver.getTitle()); } } Thread.sleep(5000); driver.switchTo().window(parent);
-		 * Thread.sleep(5000); driver.switchTo().newWindow(WindowType.TAB);
-		 * Thread.sleep(5000); driver.quit();
-		 */
 	}
-
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//	public static void main(String[] args) throws InterruptedException, IOException {
+//		WebDriver driver = new ChromeDriver();
+//		driver.get("https://the-internet.herokuapp.com/windows");
+//
+//		String parent = driver.getWindowHandle();
+//		System.out.println("Parent window title: " + driver.getTitle());
+//		driver.findElement(By.linkText("Click Here")).click();
+//		Set<String> handle = driver.getWindowHandles();
+//		for (String h : handle) {
+//			if (!h.equals(parent)) {
+//				driver.switchTo().window(h);
+//				System.out.println("Child title is: " + driver.getTitle());
+//				driver.switchTo().window(parent);
+//				System.out.println("Again Parent title is: " + driver.getTitle());
+//				driver.switchTo().newWindow(WindowType.TAB);
+//				TakesScreenshot screen = (TakesScreenshot) driver;
+//				File src = screen.getScreenshotAs(OutputType.FILE);
+//				File file;
+//				int count = 1;
+//				do {
+//				    file = new File("Screenshots/window_" + count + ".png");
+//				    count++;
+//				} while (file.exists());
+//
+//				FileUtils.copyFile(src, file);
+//				//FileUtils.copyFile(src, new File("Screenshots/window.png"));
+//				driver.quit();
+//			}
+//		}
+//	}

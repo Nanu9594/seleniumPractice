@@ -1,16 +1,18 @@
 package practice;
 
 import java.util.List;
-
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 
 public class WikiSearch {
 
 	public static void main(String[] args) throws InterruptedException {
 
+		ChromeOptions options = new ChromeOptions();
+		options.addArguments("--headless=new");
 		WebDriver driver = new ChromeDriver();
 		driver.get("https://en.wikipedia.org/");
 		driver.manage().window().maximize();
@@ -32,8 +34,6 @@ public class WikiSearch {
 		}
 		// String text = types.get(6).getText();
 		// System.out.println(text);
-
-		Thread.sleep(5000);
 
 		driver.quit();
 

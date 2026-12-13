@@ -31,7 +31,7 @@ public class seleniumOperations {
 	public static void main(String[] args) throws Exception {
 		// ---------- 1. LAUNCH BROWSER (with options) ----------
 		ChromeOptions options = new ChromeOptions();
-		// options.addArguments("--headless=new"); // run without UI
+		options.addArguments("--headless=new"); // run without UI
 		options.addArguments("--start-maximized");
 		options.addArguments("--disable-notifications");
 		options.addArguments("--incognito");
