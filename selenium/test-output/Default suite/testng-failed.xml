@@ -5,8 +5,8 @@
     <classes>
       <class name="TestNGAllOperations.TestNGAllOperations">
         <methods>
-          <include name="beforeClass"/>
           <include name="conditionalSkipTest"/>
+          <include name="beforeClass"/>
           <include name="beforeMethod"/>
           <include name="afterTest"/>
           <include name="afterClass"/>
