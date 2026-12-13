@@ -1,25 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results retried="2" ignored="2" total="7" passed="1" failed="0" skipped="2">
+<testng-results retried="2" ignored="2" total="29" passed="24" failed="0" skipped="1">
   <reporter-output>
+    <line>
+      <![CDATA[Message written to the TestNG HTML report]]>
+    </line>
   </reporter-output>
-  <suite started-at="2026-11-30T15:14:34 IST" name="Failed suite [AllOperationsSuite]" finished-at="2026-11-30T15:14:34 IST" duration-ms="157">
+  <suite started-at="2026-12-13T18:26:22 IST" name="Default suite" finished-at="2026-12-13T18:26:43 IST" duration-ms="20761">
     <groups>
+      <group name="broken">
+        <method signature="TestNGAllOperations.brokenGroupTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" name="brokenGroupTest" class="TestNGAllOperations.TestNGAllOperations"/>
+      </group> <!-- broken -->
+      <group name="init">
+        <method signature="TestNGAllOperations.initDatabase()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" name="initDatabase" class="TestNGAllOperations.TestNGAllOperations"/>
+        <method signature="TestNGAllOperations.initCache()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" name="initCache" class="TestNGAllOperations.TestNGAllOperations"/>
+      </group> <!-- init -->
+      <group name="regression">
+        <method signature="TestNGAllOperations.smokeAndRegressionTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" name="smokeAndRegressionTest" class="TestNGAllOperations.TestNGAllOperations"/>
+        <method signature="TestNGAllOperations.regressionTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" name="regressionTest" class="TestNGAllOperations.TestNGAllOperations"/>
+        <method signature="TestNGAllOperations.usesInitializedResources()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" name="usesInitializedResources" class="TestNGAllOperations.TestNGAllOperations"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="TestNGAllOperations.smokeAndRegressionTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" name="smokeAndRegressionTest" class="TestNGAllOperations.TestNGAllOperations"/>
+        <method signature="TestNGAllOperations.smokeTestOne()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" name="smokeTestOne" class="TestNGAllOperations.TestNGAllOperations"/>
+      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-11-30T15:14:34 IST" name="CoreTests(failed)" finished-at="2026-11-30T15:14:34 IST" duration-ms="96">
+    <test started-at="2026-12-13T18:26:22 IST" name="Default test" finished-at="2026-12-13T18:26:43 IST" duration-ms="20761">
       <class name="TestNGAllOperations.TestNGAllOperations">
-        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f]" started-at="2026-11-30T15:14:34 IST" name="beforeSuite" finished-at="2026-11-30T15:14:34 IST" duration-ms="22" status="PASS">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:22 IST" name="beforeSuite" finished-at="2026-12-13T18:26:22 IST" duration-ms="13" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeSuite -->
-        <test-method is-config="true" signature="beforeTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f]" started-at="2026-11-30T15:14:34 IST" name="beforeTest" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:22 IST" name="beforeTest" finished-at="2026-12-13T18:26:22 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeClass()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f]" started-at="2026-11-30T15:14:34 IST" name="beforeClass" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeClass" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeClass -->
-        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f]" started-at="2026-11-30T15:14:34 IST" name="beforeMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="3" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.priorityMinusOne()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="priorityMinusOne()[pri:-1, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="priorityMinusOne" finished-at="2026-12-13T18:26:23 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- priorityMinusOne -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=priorityMinusOne status=SUCCESS method=TestNGAllOperations.priorityMinusOne()[pri:-1, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.basicTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="basicTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="basicTest" description="Basic test with a description" finished-at="2026-12-13T18:26:23 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basicTest -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=basicTest status=SUCCESS method=TestNGAllOperations.basicTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.brokenGroupTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="brokenGroupTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="brokenGroupTest" finished-at="2026-12-13T18:26:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- brokenGroupTest -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=brokenGroupTest status=SUCCESS method=TestNGAllOperations.brokenGroupTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -30,14 +127,14 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="conditionalSkipTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f]" started-at="2026-11-30T15:14:34 IST" name="conditionalSkipTest" finished-at="2026-11-30T15:14:34 IST" duration-ms="13" status="SKIP">
+        <test-method signature="conditionalSkipTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="conditionalSkipTest" finished-at="2026-12-13T18:26:23 IST" duration-ms="2" status="SKIP">
           <exception class="org.testng.SkipException">
             <message>
               <![CDATA[Skipped on purpose: environment not ready]]>
             </message>
             <full-stacktrace>
               <![CDATA[org.testng.SkipException: Skipped on purpose: environment not ready
-at TestNGAllOperations.TestNGAllOperations.conditionalSkipTest(TestNGAllOperations.java:181)
+at TestNGAllOperations.TestNGAllOperations.conditionalSkipTest(TestNGAllOperations.java:216)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -52,72 +149,79 @@ at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:739)
 at org.testng.TestRunner.run(TestRunner.java:614)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
           </exception> <!-- org.testng.SkipException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- conditionalSkipTest -->
-        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f]" started-at="2026-11-30T15:14:34 IST" name="afterMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=conditionalSkipTest status=SKIP method=TestNGAllOperations.conditionalSkipTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f] output={null}]]]>
+                <![CDATA[[TestResult name=conditionalSkipTest status=SKIP method=TestNGAllOperations.conditionalSkipTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterMethod -->
-        <test-method is-config="true" signature="afterClass()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f]" started-at="2026-11-30T15:14:34 IST" name="afterClass" finished-at="2026-11-30T15:14:34 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- afterClass -->
-        <test-method is-config="true" signature="afterTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f]" started-at="2026-11-30T15:14:34 IST" name="afterTest" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- afterTest -->
-        <test-method is-config="true" signature="afterSuite()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@5e5d171f]" started-at="2026-11-30T15:14:34 IST" name="afterSuite" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- afterSuite -->
-      </class> <!-- TestNGAllOperations.TestNGAllOperations -->
-    </test> <!-- CoreTests(failed) -->
-    <test started-at="2026-11-30T15:14:34 IST" name="SmokeGroupTests(failed)" finished-at="2026-11-30T15:14:34 IST" duration-ms="157">
-      <class name="TestNGAllOperations.TestNGAllOperations">
-        <test-method is-config="true" signature="beforeTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="beforeTest" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeClass()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="beforeClass" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeClass -->
-        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="beforeMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="3" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.conditionalSkipTest()]]>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.contextAndReporterTest(org.testng.ITestContext)]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="conditionalSkipTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="conditionalSkipTest" finished-at="2026-11-30T15:14:34 IST" duration-ms="14" status="SKIP">
-          <exception class="org.testng.SkipException">
+        <test-method signature="contextAndReporterTest(org.testng.ITestContext)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="contextAndReporterTest" finished-at="2026-12-13T18:26:23 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@7e5afaa6]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Message written to the TestNG HTML report]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- contextAndReporterTest -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=contextAndReporterTest status=SUCCESS method=TestNGAllOperations.contextAndReporterTest(org.testng.ITestContext)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output=Message written to the TestNG HTML report]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="expectedExceptionTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="expectedExceptionTest" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <exception class="java.lang.ArithmeticException">
             <message>
-              <![CDATA[Skipped on purpose: environment not ready]]>
+              <![CDATA[/ by zero]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.testng.SkipException: Skipped on purpose: environment not ready
-at TestNGAllOperations.TestNGAllOperations.conditionalSkipTest(TestNGAllOperations.java:181)
+              <![CDATA[java.lang.ArithmeticException: / by zero
+at TestNGAllOperations.TestNGAllOperations.expectedExceptionTest(TestNGAllOperations.java:208)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -132,30 +236,47 @@ at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:739)
 at org.testng.TestRunner.run(TestRunner.java:614)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.testng.SkipException -->
+          </exception> <!-- java.lang.ArithmeticException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- conditionalSkipTest -->
-        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="afterMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="2" status="PASS">
+        </test-method> <!-- expectedExceptionTest -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=conditionalSkipTest status=SKIP method=TestNGAllOperations.conditionalSkipTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff] output={null}]]]>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.expectedExceptionTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=expectedExceptionTest status=SUCCESS method=TestNGAllOperations.expectedExceptionTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterMethod -->
-        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="beforeMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -166,7 +287,7 @@ at java.base/java.lang.Thread.run(Thread.java:1583)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method retried="true" signature="flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="flakyTest" finished-at="2026-11-30T15:14:34 IST" duration-ms="36" status="SKIP">
+        <test-method retried="true" signature="flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="flakyTest" finished-at="2026-12-13T18:26:23 IST" duration-ms="9" status="SKIP">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[Failing until attempt 3, now: 1 expected [true] but found [false]]]>
@@ -176,7 +297,7 @@ at java.base/java.lang.Thread.run(Thread.java:1583)
 at org.testng.Assert.fail(Assert.java:111)
 at org.testng.Assert.failNotEquals(Assert.java:1578)
 at org.testng.Assert.assertTrue(Assert.java:57)
-at TestNGAllOperations.TestNGAllOperations.flakyTest(TestNGAllOperations.java:191)
+at TestNGAllOperations.TestNGAllOperations.flakyTest(TestNGAllOperations.java:226)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -191,30 +312,36 @@ at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:739)
 at org.testng.TestRunner.run(TestRunner.java:614)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- flakyTest -->
-        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="afterMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=flakyTest status=SKIP method=TestNGAllOperations.flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff] output={null}]]]>
+                <![CDATA[[TestResult name=flakyTest status=SKIP method=TestNGAllOperations.flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterMethod -->
-        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="beforeMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -225,7 +352,7 @@ at java.base/java.lang.Thread.run(Thread.java:1583)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method retried="true" signature="flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="flakyTest" finished-at="2026-11-30T15:14:34 IST" duration-ms="3" status="SKIP">
+        <test-method retried="true" signature="flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="flakyTest" finished-at="2026-12-13T18:26:23 IST" duration-ms="2" status="SKIP">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[Failing until attempt 3, now: 2 expected [true] but found [false]]]>
@@ -235,7 +362,7 @@ at java.base/java.lang.Thread.run(Thread.java:1583)
 at org.testng.Assert.fail(Assert.java:111)
 at org.testng.Assert.failNotEquals(Assert.java:1578)
 at org.testng.Assert.assertTrue(Assert.java:57)
-at TestNGAllOperations.TestNGAllOperations.flakyTest(TestNGAllOperations.java:191)
+at TestNGAllOperations.TestNGAllOperations.flakyTest(TestNGAllOperations.java:226)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -250,30 +377,36 @@ at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:739)
 at org.testng.TestRunner.run(TestRunner.java:614)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- flakyTest -->
-        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="afterMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=flakyTest status=SKIP method=TestNGAllOperations.flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff] output={null}]]]>
+                <![CDATA[[TestResult name=flakyTest status=SKIP method=TestNGAllOperations.flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterMethod -->
-        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="beforeMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -284,30 +417,510 @@ at java.base/java.lang.Thread.run(Thread.java:1583)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="flakyTest" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
+        <test-method signature="flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="flakyTest" finished-at="2026-12-13T18:26:23 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- flakyTest -->
-        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="afterMethod" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=flakyTest status=SUCCESS method=TestNGAllOperations.flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff] output={null}]]]>
+                <![CDATA[[TestResult name=flakyTest status=SUCCESS method=TestNGAllOperations.flakyTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterMethod -->
-        <test-method is-config="true" signature="afterClass()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="afterClass" finished-at="2026-11-30T15:14:34 IST" duration-ms="1" status="PASS">
+        <test-method signature="hardAssertions()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="hardAssertions" finished-at="2026-12-13T18:26:23 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hardAssertions -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.hardAssertions()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=hardAssertions status=SUCCESS method=TestNGAllOperations.hardAssertions()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.initCache()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="initCache()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="initCache" finished-at="2026-12-13T18:26:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initCache -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=initCache status=SUCCESS method=TestNGAllOperations.initCache()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="initDatabase()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="initDatabase" finished-at="2026-12-13T18:26:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDatabase -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.initDatabase()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=initDatabase status=SUCCESS method=TestNGAllOperations.initDatabase()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="regressionTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="regressionTest" finished-at="2026-12-13T18:26:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- regressionTest -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.regressionTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="afterMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=regressionTest status=SUCCESS method=TestNGAllOperations.regressionTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="beforeMethod" finished-at="2026-12-13T18:26:23 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.repeatedTest() throws java.io.IOException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="repeatedTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:23 IST" name="repeatedTest" finished-at="2026-12-13T18:26:29 IST" duration-ms="6252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- repeatedTest -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:29 IST" name="afterMethod" finished-at="2026-12-13T18:26:29 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=repeatedTest status=SUCCESS method=TestNGAllOperations.repeatedTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:29 IST" name="beforeMethod" finished-at="2026-12-13T18:26:29 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.repeatedTest() throws java.io.IOException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="repeatedTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:29 IST" name="repeatedTest" finished-at="2026-12-13T18:26:34 IST" duration-ms="5529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- repeatedTest -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:34 IST" name="afterMethod" finished-at="2026-12-13T18:26:34 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=repeatedTest status=SUCCESS method=TestNGAllOperations.repeatedTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="repeatedTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:34 IST" name="repeatedTest" finished-at="2026-12-13T18:26:43 IST" duration-ms="8264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- repeatedTest -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:34 IST" name="beforeMethod" finished-at="2026-12-13T18:26:34 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.repeatedTest() throws java.io.IOException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=repeatedTest status=SUCCESS method=TestNGAllOperations.repeatedTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeSmokeGroup()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeSmokeGroup" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSmokeGroup -->
+        <test-method signature="smokeAndRegressionTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="smokeAndRegressionTest" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- smokeAndRegressionTest -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.smokeAndRegressionTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=smokeAndRegressionTest status=SUCCESS method=TestNGAllOperations.smokeAndRegressionTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="smokeTestOne()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="smokeTestOne" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- smokeTestOne -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.smokeTestOne()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=smokeTestOne status=SUCCESS method=TestNGAllOperations.smokeTestOne()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.softAssertions()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterSmokeGroup()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterSmokeGroup" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSmokeGroup -->
+        <test-method signature="softAssertions()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="softAssertions" finished-at="2026-12-13T18:26:43 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- softAssertions -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=softAssertions status=SUCCESS method=TestNGAllOperations.softAssertions()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.timeoutTest() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="timeoutTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="timeoutTest" finished-at="2026-12-13T18:26:43 IST" duration-ms="511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- timeoutTest -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=timeoutTest status=SUCCESS method=TestNGAllOperations.timeoutTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.usesInitializedResources()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="usesInitializedResources()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="usesInitializedResources" depends-on-groups="init" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- usesInitializedResources -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=usesInitializedResources status=SUCCESS method=TestNGAllOperations.usesInitializedResources()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.priorityOne()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="priorityOne()[pri:1, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="priorityOne" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- priorityOne -->
+        <test-method signature="priorityTwo()[pri:2, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="priorityTwo" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- priorityTwo -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.priorityTwo()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=priorityOne status=SUCCESS method=TestNGAllOperations.priorityOne()[pri:1, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=priorityTwo status=SUCCESS method=TestNGAllOperations.priorityTwo()[pri:2, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.login()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="login()[pri:10, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="login" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=login status=SUCCESS method=TestNGAllOperations.login()[pri:10, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.openDashboard()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="openDashboard()[pri:11, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="openDashboard" finished-at="2026-12-13T18:26:43 IST" depends-on-methods="TestNGAllOperations.TestNGAllOperations.login" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openDashboard -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=openDashboard status=SUCCESS method=TestNGAllOperations.openDashboard()[pri:11, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="logout()[pri:12, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="logout" finished-at="2026-12-13T18:26:43 IST" depends-on-methods="TestNGAllOperations.TestNGAllOperations.openDashboard, TestNGAllOperations.TestNGAllOperations.login" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.logout()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logout status=SUCCESS method=TestNGAllOperations.logout()[pri:12, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="cleanupAlwaysRuns()[pri:13, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="cleanupAlwaysRuns" finished-at="2026-12-13T18:26:43 IST" depends-on-methods="TestNGAllOperations.TestNGAllOperations.login" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanupAlwaysRuns -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="beforeMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestNGAllOperations.TestNGAllOperations.cleanupAlwaysRuns()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterMethod" finished-at="2026-12-13T18:26:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cleanupAlwaysRuns status=SUCCESS method=TestNGAllOperations.cleanupAlwaysRuns()[pri:13, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterClass" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterClass -->
-        <test-method is-config="true" signature="afterTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@7586beff]" started-at="2026-11-30T15:14:34 IST" name="afterTest" finished-at="2026-11-30T15:14:34 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterTest" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:TestNGAllOperations.TestNGAllOperations@1573f9fc]" started-at="2026-12-13T18:26:43 IST" name="afterSuite" finished-at="2026-12-13T18:26:43 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
       </class> <!-- TestNGAllOperations.TestNGAllOperations -->
-    </test> <!-- SmokeGroupTests(failed) -->
-  </suite> <!-- Failed suite [AllOperationsSuite] -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

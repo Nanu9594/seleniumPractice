@@ -5,7 +5,7 @@
     <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="selenium"/>
     <stringAttribute key="org.eclipse.jdt.launching.SOURCE_PATH_PROVIDER" value="org.eclipse.m2e.launchconfig.sourcepathProvider"/>
     <mapAttribute key="org.testng.eclipse.ALL_CLASS_METHODS">
-        <mapEntry key="TestNGAllOperations.TestNGAllOperations" value="afterSmokeGroup;initDatabase;afterClass;smokeAndRegressionTest;conditionalSkipTest;afterMethod;repeatedTest;beforeSmokeGroup;logout;basicTest;login;contextAndReporterTest;brokenGroupTest;flakyTest;regressionTest;timeoutTest;afterSuite;beforeTest;usesInitializedResources;softAssertions;beforeMethod;beforeSuite;afterTest;hardAssertions;beforeClass;smokeTestOne;priorityMinusOne;cleanupAlwaysRuns;ignoredTest;expectedExceptionTest;priorityOne;openDashboard;initCache;priorityTwo"/>
+        <mapEntry key="TestNGAllOperations.TestNGAllOperations" value="repeatedTest;conditionalSkipTest;smokeTestOne;timeoutTest;regressionTest;initCache;contextAndReporterTest;login;beforeClass;cleanupAlwaysRuns;afterMethod;usesInitializedResources;afterClass;beforeSmokeGroup;priorityMinusOne;openDashboard;initDatabase;priorityTwo;softAssertions;beforeMethod;ignoredTest;priorityOne;beforeSuite;hardAssertions;expectedExceptionTest;logout;beforeTest;afterTest;afterSmokeGroup;flakyTest;brokenGroupTest;afterSuite;smokeAndRegressionTest;basicTest"/>
     </mapAttribute>
     <listAttribute key="org.testng.eclipse.CLASS_TEST_LIST">
         <listEntry value="TestNGAllOperations.TestNGAllOperations"/>

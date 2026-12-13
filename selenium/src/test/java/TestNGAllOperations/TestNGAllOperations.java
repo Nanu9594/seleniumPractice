@@ -1,5 +1,12 @@
 package TestNGAllOperations;
 
+import org.apache.commons.io.FileUtils;
+import org.openqa.selenium.By;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WindowType;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
 import org.testng.ITestContext;
 import org.testng.ITestResult;
@@ -20,9 +27,12 @@ import org.testng.asserts.SoftAssert;
 
 import RetryAnalyzerTest.RetryAnalyzer;
 
+import java.io.File;
+import java.io.IOException;
 import java.lang.reflect.Method;
 import java.util.Arrays;
 import java.util.List;
+import java.util.Set;
 
 /**
  * TestNG cheat-sheet part 1: annotations, @Test attributes, assertions.
@@ -160,10 +170,39 @@ public class TestNGAllOperations {
     public void timeoutTest() throws InterruptedException {
         Thread.sleep(500);
     }
+    
+    
+    
+    
 
     // invocationCount: run the same test N times
     @Test(invocationCount = 3)
-    public void repeatedTest() { System.out.println("repeated run"); }
+    public void repeatedTest() throws IOException {
+    	WebDriver driver = new ChromeDriver();
+		driver.get("https://the-internet.herokuapp.com/windows");
+		String parent = driver.getWindowHandle();
+		System.out.println("Parent Window title is: " + driver.getTitle());
+		driver.findElement(By.linkText("Click Here")).click();
+		Set<String> handle = driver.getWindowHandles();
+		for (String h : handle) {
+			if (!h.equals(parent)) {
+				driver.switchTo().window(h);
+				System.out.println("Child Parent window title is: " + driver.getTitle());
+				driver.switchTo().newWindow(WindowType.TAB);
+				TakesScreenshot screen = (TakesScreenshot) driver;
+				File src = screen.getScreenshotAs(OutputType.FILE);
+				File file;
+				int count = 1;
+				do {
+					file = new File("Screenshots/first" + count + ".png");
+					count++;
+				} while (file.exists());
+				FileUtils.copyFile(src, file);
+				driver.quit();
+			}
+		}
+    	System.out.println("repeated run"); 
+    	}
 
     // expectedExceptions (+ optional message regex)
     @Test(expectedExceptions = ArithmeticException.class,
