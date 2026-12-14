@@ -5,6 +5,7 @@
 		<item key="wholeword" value="false"/>
 		<item key="isRegEx" value="false"/>
 		<list key="findhistory">
+			<item value="invo"/>
 			<item value="factor"/>
 		</list>
 		<list key="replacehistory">
